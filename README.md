@@ -16,8 +16,8 @@ Messaging service to listen for and record all auditable actions across OpenRMF.
 * The C# NATS.Net library 
 
 ## Making your local Docker image
-* make build
-* make latest
+* make docker
+* make dockerhub
 
 ## creating the database user
 * ~/mongodb/bin/mongo 'mongodb://root:myp2ssw0rd@localhost'
